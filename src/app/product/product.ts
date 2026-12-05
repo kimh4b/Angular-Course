@@ -9,5 +9,8 @@ import { Component, input } from '@angular/core';
 export class Product {
   name = input<string>();
   price = input<number>();
-  stock = input<number>();
+  isAvailable = input<boolean>();
+
+  
+
 }

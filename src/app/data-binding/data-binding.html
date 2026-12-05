@@ -1,0 +1,20 @@
+<br />
+<hr />
+<h1>Products</h1>
+<p>Name: {{ name }}</p>
+<p>Price: {{ price }}</p>
+<p 
+    [class.out-of-stock]="!isAvailable" 
+    [style.color]="textColor">
+  Availability: {{ isAvailable ? 'In stock' : 'Out of stock' }}
+</p>
+<button 
+    class="border cursor-pointer" 
+    [disabled]="!isAvailable">
+    Add to Cart
+</button>
+<br /><br />
+<hr />
+<p>Quantity: {{ quantity }}</p>
+<button class="border" (click)="increaseQuantity()">+1</button>
+<button class="border" (click)="decreaseQuantity()">-1</button>
