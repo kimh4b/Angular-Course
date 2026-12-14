@@ -2,8 +2,9 @@ import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { Product } from './product/product';
 import { DataBinding } from './data-binding/data-binding';
+import { Directives } from './directives/directives';
 @Component({
-  imports: [RouterOutlet, Product, DataBinding],
+  imports: [RouterOutlet, Product, DataBinding, Directives],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',

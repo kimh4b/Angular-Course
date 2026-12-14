@@ -1,0 +1,25 @@
+@if (stocks.length === 0) {
+  <p>No Products</p>
+}
+
+@for (stock of stocks; track stock.id) {
+  <div class="rounded-xl border p-4 shadow-sm">
+    <h3 class="text-lg font-semibold">{{ stock.name | uppercase}}</h3>
+
+    <p class="text-gray-500">Price: {{ stock.price | currency:'USD':'symbol':'1.0-0' }}</p>
+
+    <p>Created: {{ stock.createdAt | date: 'dd/MMM/yyyy' }}</p>
+
+    @switch (stock.stock > 5 ? 'in-stock' : stock.stock === 0 ? 'out-of-stock' : 'low-stock') {
+      @case ('in-stock') {
+        <p class="text-green-600 bg-green-50">In Stock</p>
+      }
+      @case ('low-stock') {
+        <p class="text-orange-600 bg-orange-50">Low Stock</p>
+      }
+      @case ('out-of-stock') {
+        <p class="text-red-600 bg-red-50">Out of stock</p>
+      }
+    }
+  </div>
+}
