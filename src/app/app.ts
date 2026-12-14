@@ -3,8 +3,9 @@ import { RouterOutlet } from '@angular/router';
 import { Product } from './product/product';
 import { DataBinding } from './data-binding/data-binding';
 import { Directives } from './directives/directives';
+import { Reactivity } from './reactivity/reactivity';
 @Component({
-  imports: [RouterOutlet, Product, DataBinding, Directives],
+  imports: [RouterOutlet, Product, DataBinding, Directives, Reactivity],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
